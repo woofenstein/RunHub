@@ -8,6 +8,7 @@ export const VERSION = versionOf(import.meta.url);
 // Newest first. A new version adds its entry here when it is stamped; tests/versions.test.js checks the top entry
 // is the stamped version.
 export const CHANGES = [
+  { v: '69', date: '2026-12-23', items: ['Run Hub has a new web address, woofenstein.github.io/RunHub, and its race maps use the navy style there.'] },
   { v: '68', date: '2026-11-29', items: ['When a race is coming up, Ziggy stands on all four paws, panting, and springs on the spot instead of twitching a leg.'] },
   { v: '67', date: '2026-11-29', items: ['Ziggy moves on to his next remark by himself after about 45 seconds; a tap still shows the next one straight away.'] },
   { v: '66', date: '2026-11-29', items: ['Ziggy takes it easier: he mostly sits and fidgets or naps, and brings out a toy or the ball only now and then.'] },
