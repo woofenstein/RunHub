@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { CARTO_HOST, mapSource, tileSpec } from '../js/map-tiles.js';
 
 test('mapSource picks CARTO only on the site\'s host with a key, and the browser\'s choice wins', () => {
-  assert.equal(mapSource('carpe-canem.github.io', null, 'k'), 'carto');
+  assert.equal(mapSource('woofenstein.github.io', null, 'k'), 'carto');
   assert.equal(mapSource('localhost', null, 'k'), 'osm');
   assert.equal(mapSource(CARTO_HOST, null, ''), 'osm');
   assert.equal(mapSource('localhost', 'carto', 'k'), 'carto');

@@ -8,7 +8,7 @@ A Strava dashboard for runners that you can open before a run or after one. It o
 - **Ziggy:** he speaks one line at a time. Press him or his bubble for the next one. His mood matches the line, and between lines he fidgets and sometimes trots to a new spot. With reduced motion switched on in your device, lines appear whole, nothing types, moves, counts up or flashes, and the countdown still ticks.
 - **Miles or kilometres:** the Units setting on the Data page switches mileage and race distances, paces, splits and heights between the two. It is kept in this browser only.
 
-Live at **https://carpe-canem.github.io/RunHub/**. To try it without connecting anything, add `?demo` to the end of the address.
+Live at **https://woofenstein.github.io/RunHub/**. To try it without connecting anything, add `?demo` to the end of the address.
 
 ## Privacy
 
@@ -16,14 +16,14 @@ Live at **https://carpe-canem.github.io/RunHub/**. To try it without connecting 
 - **Everything stays in your browser.** Your Client ID, Client Secret, tokens and cached data (race history included) are kept in that browser's `localStorage`. Nothing is sent to the site owner or anyone else.
 - **Each runner brings their own Strava API app**, so everyone's keys, data and rate limits are separate.
 - **Two ways out, on the Data page.** "Forget this browser" wipes everything from that browser and leaves your other devices connected. "Disconnect everywhere" also revokes the page's access at Strava, which signs out every device.
-- **Note for the site owner:** every GitHub Pages project site on this account shares the origin `carpe-canem.github.io`, and so shares `localStorage`. Only host pages you trust under this account. Better still, use a custom domain for this dashboard.
+- **Note for the site owner:** every GitHub Pages project site on this account shares the origin `woofenstein.github.io`, and so shares `localStorage`. Only host pages you trust under this account. Better still, use a custom domain for this dashboard.
 
 ## Connecting (each runner, once per browser)
 
 1. Go to <https://www.strava.com/settings/api> and create an app:
    - **Category:** Visualizer
-   - **Website:** `https://carpe-canem.github.io/RunHub/`
-   - **Authorization Callback Domain:** `carpe-canem.github.io`
+   - **Website:** `https://woofenstein.github.io/RunHub/`
+   - **Authorization Callback Domain:** `woofenstein.github.io`
 2. Upload any icon, then copy the **Client ID** and **Client Secret**.
 3. Open the dashboard, paste them in, click **Connect with Strava**, and approve on Strava's screen.
 

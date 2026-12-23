@@ -4,7 +4,7 @@ import { K, store } from './core.js';
 // The CARTO key is public by design: CARTO restricts it to the site's address (CARTO_HOST), so it is useless elsewhere.
 // It is the one secret allowed in this repository.
 export const CARTO_KEY = 'cb1_5gov_1_55151d29ac778071cbf351c0';
-export const CARTO_HOST = 'carpe-canem.github.io';
+export const CARTO_HOST = 'woofenstein.github.io';
 
 const OSM_COPY = '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
 const CARTO_COPY = `${OSM_COPY} contributors © <a href="https://carto.com/attributions">CARTO</a>`;
